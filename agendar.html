@@ -119,57 +119,5 @@
         </div>
     </main>
 
-    <script>
-        const horarios = document.querySelectorAll(".horario");
-        const horarioEscolhido = document.getElementById("horarioEscolhido");
-        const data = document.getElementById("data");
-        const confirmar = document.getElementById("confirmar");
-
-        let horarioSelecionado = "";
-
-        // Impede selecionar datas anteriores
-        const hoje = new Date();
-        const ano = hoje.getFullYear();
-        const mes = String(hoje.getMonth() + 1).padStart(2, "0");
-        const dia = String(hoje.getDate()).padStart(2, "0");
-
-        data.min = `${ano}-${mes}-${dia}`;
-
-        horarios.forEach(botao => {
-            botao.addEventListener("click", () => {
-
-                horarios.forEach(item => {
-                    item.classList.remove("selecionado");
-                });
-
-                botao.classList.add("selecionado");
-
-                horarioSelecionado = botao.textContent;
-
-                horarioEscolhido.textContent = horarioSelecionado;
-            });
-        });
-
-        confirmar.addEventListener("click", () => {
-
-            if (!data.value) {
-                alert("Por favor, escolha uma data!");
-                return;
-            }
-
-            if (!horarioSelecionado) {
-                alert("Por favor, escolha um horário!");
-                return;
-            }
-
-            alert(
-                "Agendamento selecionado!\n" +
-                "Data: " + data.value + "\n" +
-                "Horário: " + horarioSelecionado
-            );
-
-        });
-    </script>
-
 </body>
 </html>

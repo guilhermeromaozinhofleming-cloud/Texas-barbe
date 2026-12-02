@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Galeria | Texas Barber</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="Css/style.css">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #120F0E;
+            color: #F3F0EB;
+        }
+
+        .foto-galeria {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 1px solid #8B2628;
+            transition: 0.3s;
+        }
+
+        .foto-galeria:hover {
+            transform: scale(1.02);
+            border-color: #C28E5F;
+        }
+    </style>
+</head>
+
+<body class="bg-[#120F0E] text-[#F3F0EB]">
+
+    <!-- Cabeçalho -->
+    <header class="flex justify-between items-center px-8 py-6 border-b border-[#2A2421] max-w-7xl mx-auto">
+
+        <div class="flex items-center space-x-2">
+            <span class="bg-[#C28E5F] text-[#120F0E] font-bold px-2 py-1 text-sm rounded">TB</span>
+
+            <div class="leading-tight">
+                <span class="font-bold tracking-wider text-sm block">TEXAS BARBER</span>
+                <span class="text-[10px] text-[#A39B95] tracking-widest block">
+                    BARBER SHOP / EST. 2018
+                </span>
+            </div>
+        </div>
+
+        <nav class="flex items-center gap-5 text-sm text-[#A39B95]">
+            <a href="index.html" class="hover:text-[#F3F0EB]">INÍCIO</a>
+            <a href="agendar.html" class="hover:text-[#F3F0EB]">AGENDAR</a>
+        </nav>
+
+    </header>
+
+    <!-- Título -->
+    <section class="text-center px-8 py-16">
+
+        <span class="text-[#C28E5F] text-xs font-semibold tracking-widest">
+            BARBEARIA • ESTILO • ATITUDE
+        </span>
+
+        <h1 class="text-4xl md:text-5xl font-extrabold mt-4">
+            GALERIA TEXAS
+        </h1>
+
+        <p class="text-[#A39B95] mt-4 max-w-xl mx-auto">
+            Conheça um pouco dos nossos serviços, estilos e do ambiente da Texas Barber.
+        </p>
+
+    </section>
+
+    <!-- Galeria de imagens -->
+    <main class="max-w-7xl mx-auto px-8 pb-20">
+
+        <h2 class="text-2xl font-bold mb-2">
+            NOSSOS TRABALHOS
+        </h2>
+
+        <p class="text-[#A39B95] mb-8">
+            Cortes, barba e detalhes que fazem a diferença.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            <figure>
+                <img class="foto-galeria"
+                     src="Assts/Low-fade.png"
+                     alt="Corte masculino">
+
+                <figcaption class="text-[#C28E5F] mt-3 font-semibold">
+                    LOW FADE
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img class="foto-galeria"
+                     src="Assts/Mullet.png"
+                     alt="Barba e contorno">
+
+                <figcaption class="text-[#C28E5F] mt-3 font-semibold">
+                    MULLET
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img class="foto-galeria"
+                     src="Assts/Serviço3.jpeg"
+                     alt="Combo Texas">
+
+                <figcaption class="text-[#C28E5F] mt-3 font-semibold">
+                    COMBO TEXAS
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img class="foto-galeria"
+                     src="Assts/Americano.png"
+                     alt="Texas Barber">
+
+                <figcaption class="text-[#C28E5F] mt-3 font-semibold">
+                    CORTE AMERICANO
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img class="foto-galeria"
+                     src="Assts/Tape-fade.png"
+                     alt="Interior da barbearia">
+
+                <figcaption class="text-[#C28E5F] mt-3 font-semibold">
+                    TAPER FADE
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img class="foto-galeria"
+                     src="Assts/BRO FLOW.png"
+                     alt="Interior da barbearia">
+
+                <figcaption class="text-[#C28E5F] mt-3 font-semibold">
+                    BRO FLOW
+                </figcaption>
+            </figure>
+
+        </div>
+
+        <!-- Agendar -->
+        <div class="text-center mt-14">
+
+            <a href="agendar.html"
+               class="inline-block bg-[#C28E5F] text-[#120F0E] font-bold px-8 py-4 rounded hover:bg-[#b07d50] transition">
+
+                AGENDAR HORÁRIO →
+
+            </a>
+
+        </div>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="border-t border-[#2A2421] py-8 px-8 text-center text-xs text-[#A39B95]">
+
+        <p class="font-bold text-[#F3F0EB]">
+            TEXAS BARBER
+        </p>
+
+        <p class="mt-2">
+            © 2026 TEXAS BARBER
+        </p>
+
+    </footer>
+
+</body>
+</html>
